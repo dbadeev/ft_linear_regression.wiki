@@ -3,7 +3,7 @@
 ---
 ## Постановка задачи:
 
-Пусть $\Large y$ - цены на автомобили, $\Large x$ - их соответствующие пробеги. 
+Пусть $\Large y$ - цены на автомобили, $\Large x$ - их соответствующие пробеги. <br>
 Нужно построить регрессионную модель, предсказывающую стоимость автомобиля по его пробегу на основе данных из датасета.
 
 
@@ -16,23 +16,21 @@
 
 $\qquad \qquad \qquad \Large MSE(y, \hat y(a, b, x)) = \frac {1}{N} \cdot  \sum\limits_{i=1}^{N}(y_i - \hat y_i)^2 \rightarrow min$, где 
 
-$\Large y_i$ - наблюдаемые значения, <br>
-$\Large \hat y_i = a + bx_i$, где 
-$\Large x_i$ - признак (регрессор) $\Large i$-го эксперимента, <br> 
-$\Large N$ - количество экспериментов. 
+$\qquad \Large y_i$ - наблюдаемые значения, <br>
+$\qquad \Large \hat y_i = a + bx_i$, где 
+$\qquad \Large x_i$ - признак (регрессор) $\Large i$-го эксперимента, <br> 
+$\qquad \Large N$ - количество экспериментов. 
 
  <br>
 
 Для нахождения минимума, воспользуемся _методом градиентного спуска_. <br>
-Т.е. зафиксировав некоторые начальные $\Large a$ и $\Large b$, будем двигаться по $\Large MSE$ в направлении антиградиента (т.е. уменьшения функции) к минимуму, на каждом шаге изменяя новые $\Large a$ и $\Large b$ на небольшие значения. <br>
+Т.е. зафиксировав некоторые начальные $\Large a$ и $\Large b$ (по требованиям в Проекте они берутся равными $\Large 0$), будем двигаться по $\Large MSE$ в направлении антиградиента (т.е. уменьшения функции) к минимуму, на каждом шаге изменяя новые $\Large a$ и $\Large b$ на небольшие значения. <br>
 Поскольку $\Large MSE$ - квадратичная функция, этот минимум - единственный. 
 
-Вычислим градиент (частные производные) $\Large MSE$  по $\Large a$ и $\Large b$, используя формулу нахождения производной сложной функции 
- 
- (если $\Large {\displaystyle h(x)=f(g(x))}$, то $\Large {\displaystyle h'(x)=f'(g(x))g'(x)}$):
+Вычислим градиент (частные производные) $\Large MSE$  по $\Large a$ и $\Large b$, используя формулу нахождения производной сложной функции (если $\Large {\displaystyle h(x)=f(g(x))}$, то $\Large {\displaystyle h'(x)=f'(g(x))g'(x)}$):
 
-$$\Large \frac {\partial MSE}{\partial a} = \frac {\partial MSE}{\partial \hat y} \cdot \frac {\partial \hat y}{\partial a} = \frac{2}{N} \cdot \sum\limits_{i=1}^{N} 2(y_i - \hat y_i) \cdot (-1) = - \frac{2}{N} \cdot \sum\limits_{i=1}^{N}(y_i - \hat y_i)$$
-$$\Large \frac {\partial MSE}{\partial b} = \frac {\partial MSE}{\partial \hat y} \cdot \frac {\partial \hat y}{\partial b} = \frac{1}{N} \cdot\sum\limits_{i=1}^{N} 2 \cdot (y_i - \hat y_i) \cdot (-x_i) = - \frac{2}{N} \cdot \sum\limits_{i=1}^{N}x_i(y_i - \hat y_i)$$
+Для $\Large a$: $\qquad \Large \frac {\partial MSE}{\partial a} = \frac {\partial MSE}{\partial \hat y} \cdot \frac {\partial \hat y}{\partial a} = \frac{2}{N} \cdot \sum\limits_{i=1}^{N} 2(y_i - \hat y_i) \cdot (-1) = - \frac{2}{N} \cdot \sum\limits_{i=1}^{N}(y_i - \hat y_i)$ <br>
+Для $\Large b$: $\qquad \Large \frac {\partial MSE}{\partial b} = \frac {\partial MSE}{\partial \hat y} \cdot \frac {\partial \hat y}{\partial b} = \frac{1}{N} \cdot\sum\limits_{i=1}^{N} 2 \cdot (y_i - \hat y_i) \cdot (-x_i) = - \frac{2}{N} \cdot \sum\limits_{i=1}^{N}x_i(y_i - \hat y_i)$
 
 
 Метод градиентного спуска
@@ -49,7 +47,7 @@ $$\Large \frac {\partial MSE}{\partial b} = \frac {\partial MSE}{\partial \hat y
 
 В качестве базового, для регуляризированных значений данных, возьмем 
 
-$$\Large \Delta_{loss} = 1e^{-12}$$.
+$\Large \Delta_{loss} = 1e^{-12}$.
 
 Регуляризация и дерегуляризация коэффициентов $$\Large a, b$$
 
