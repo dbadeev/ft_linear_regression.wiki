@@ -112,34 +112,34 @@ $\qquad\qquad\qquad \Large b_{reg} = 0$
 <br> 
 $\qquad\qquad\qquad \Large a_{reg} = - \frac {y_{min}} {y_{max} - y_{min}}$
 <br><br>
- Выражение для линейной регрессии через регуляризованные коэффициенты $$\Large a_{reg}, b_{reg}$$ также можно представить в виде:
- $\Large y = {\Delta_y} \cdot {a_{reg}} - {x_{min}} \cdot \frac {\Delta_y} {\Delta_x} \cdot b_{reg} + y_{min} + (b_{reg} \cdot \frac {\Delta_y}{\Delta_x}) \cdot x = {\Delta_y} \cdot {a_{reg}} + b_{reg} \cdot \frac {\Delta_y}{\Delta_x} \cdot(x - x_{min}) + y_{min}$
+
+Выражение для линейной регрессии через регуляризованные коэффициенты $\Large a_{reg}; b_{reg}$ также можно представить в виде:
+$\qquad\qquad\qquad \Large y = {\Delta_y} \cdot {a_{reg}} - {x_{min}} \cdot \frac {\Delta_y} {\Delta_x} \cdot b_{reg} + y_{min} + (b_{reg} \cdot \frac {\Delta_y}{\Delta_x}) \cdot x = {\Delta_y} \cdot {a_{reg}} + b_{reg} \cdot \frac {\Delta_y}{\Delta_x} \cdot(x - x_{min}) + y_{min}$
+<br><br>
  
- Значения $\Large x, \; y$ через соответствующие $\Large x_{reg}, \;y_{reg}$:
+Значения $\Large x; y$ - через соответствующие $\Large x_{reg};y_{reg}$:
 
-
-    $\Large y = y_{reg} \cdot \Delta_y + y_{min}$
+$\qquad\qquad\qquad \Large y = y_{reg} \cdot \Delta_y + y_{min}$
     
-    $\Large x = x_{reg} \cdot \Delta_x +x_{min},$ 
-    где
-            $\Large \Delta_y = y_{max} - y_{min}$
-            $\Large \Delta_x = x_{max} - x_{min}$
+$\qquad\qquad\qquad \Large x = x_{reg} \cdot \Delta_x +x_{min},$ где $\Large \Delta_y = y_{max} - y_{min}$ и $\Large \Delta_x = x_{max} - x_{min}$
+<br>
+<br>
 
-
-Модель и результаты
+## Модель и результаты
 
 Модель тренировалась со следующими параметрами:
 
 $\Large \eta = 0.2; \quad epochs = 1500; \quad \Delta_{loss} = 1e^{-12}$
 
-Для коэффициентов $a, b$ получен следующий результат:
+Для коэффициентов $\Large a; b$ получен следующий результат:
 
 $\Large [a, b] = [8499.586138425148, -0.021448835093484494]$
 
-Для достижения указанных результатов при заданном $$\Delta_{loss}$$, хватило $$1243 \; epochs$$.
+Для достижения указанных результатов при заданном $\Large \Delta_{loss} = 1e^{-12}$, хватило $\Large 1243 \  epochs$.
+<br>
+<br>
 
-
-Оценка качества модели линейной регрессии
+### Оценка качества модели линейной регрессии
 1. Средняя квадратичная ошибка (Mean Squared Error, MSE)
     Служит для сравнения моделей, но не для оценки качества модели с т.з. решения задачи. Выделяет грубые ошибки за счет возведения в квадрат ошибки прогноза. 
     Чувствительна к выбросам.
