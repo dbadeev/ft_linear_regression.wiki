@@ -63,46 +63,55 @@ $\qquad\qquad\qquad \Large y = a + bx$ <br>
     
 
 Регуляризатор - _минимакс_. <br>
-После применения регуляризатора, новые значения попадают в отрезок $\Large [0.0, 1.0]$: 
+После применения регуляризатора, новые значения попадают в отрезок $\Large [0.0, 1.0]$: <br>
 
-
-    $\Large y_{reg} = \frac{y-y_{min}}{\Delta_y}, \qquad \Delta_y = y_{max} - y_{min}$
+$\qquad\qquad\qquad \Large y_{reg} = \frac{y-y_{min}}{\Delta_y}, \qquad \Delta_y = y_{max} - y_{min}$
     
-     $\Large x_{reg} = \frac{x-x_{min}}{\Delta_x},\qquad \Delta_x = x_{max} - x_{min}$
+$\qquad\qquad\qquad \Large x_{reg} = \frac{x-x_{min}}{\Delta_x},\qquad \Delta_x = x_{max} - x_{min}$
 
-Подставляя в начальную формулу новые значения $\Large y_{new}, \; x_{new}$ ($\Large a_{reg}, \; b_{reg}$ будут также отличаться от начальных $\Large a, \; b$) получим:
+Подставляя в начальную формулу новые значения $\Large y_{new}; x_{new}$ ($\Large a_{reg}; b_{reg}$ будут также отличаться от начальных $\Large a; b$) получим:
 
-$\Large \frac{y-y_{min}}{\Delta_y} = a_{reg} + b_{reg}\frac{x - x_{min}}{\Delta_{x}}$
+$\qquad\qquad\qquad \huge \frac{y-y_{min}}{\Delta_y} = a_{reg} + b_{reg}\frac{x - x_{min}}{\Delta_{x}}$
+<br>
 
-Выразим $\Large y$ через новые значения:
-$\Large y = \stackrel{\huge a} {\overline {(\Delta_y \cdot (a_{reg}- b_{reg}\cdot \frac{x_{min}}{\Delta_x}) + y_{min})}} + \stackrel{\huge b} {\overline {(b_{reg}\cdot \frac {\Delta_y}{\Delta_x})}} x$
+Выразим $\Large y$ через новые значения: <br>
+$\qquad\qquad\qquad \Large y = \overbrace{(\Delta_y \cdot (a_{reg}- b_{reg}\cdot \frac{x_{min}}{\Delta_x}) + y_{min})}^{\huge a} + \overbrace {(b_{reg}\cdot \frac {\Delta_y}{\Delta_x})}^{\huge b} x$
+<br>
 
-Для первоначальных значений $\Large a,\; b$   получаем:
+Таким образом, для первоначальных значений $\Large a; b$   получаем: <br>
 
-$\Large a = \Delta_y \cdot (a_{reg}- b_{reg} \cdot \frac{x_{min}}{\Delta_x}) + y_{min}$
+$\qquad\qquad\qquad \Large a = \Delta_y \cdot (a_{reg}- b_{reg} \cdot \frac{x_{min}}{\Delta_x}) + y_{min}$
 
-$\Large b =  b_{reg}\cdot \frac {\Delta_y}{\Delta_x}$
+$\qquad\qquad\qquad \Large b =  b_{reg}\cdot \frac {\Delta_y}{\Delta_x}$
 
-Соответственно,
+<br>
+Или, <br>
 
-$$\Large a = {\Delta_y} \cdot {a_{reg}} - {x_{min}} \cdot \frac {\Delta_y} {\Delta_x} \cdot b_{reg} + y_{min}$$
+$\qquad\qquad\qquad \Large a = {\Delta_y} \cdot {a_{reg}} - {x_{min}} \cdot \frac {\Delta_y} {\Delta_x} \cdot b_{reg} + y_{min}$
 
-$$\Large b =  b_{reg} \cdot \frac {\Delta_y}{\Delta_x}$$
+$\qquad\qquad\qquad \Large b =  b_{reg} \cdot \frac {\Delta_y}{\Delta_x}$
+<br><br>
 
 И, окончательно:
 
-$\Large a = a_{reg} \cdot ({y_{max} - y_{min}}) - b_{reg} \cdot x_{min} \cdot  \frac {y_{max} - y_{min}}{x_{max} - x_{min}} + y_{min}$
+$\qquad\qquad\qquad \Large a = a_{reg} \cdot ({y_{max} - y_{min}}) - b_{reg} \cdot x_{min} \cdot  \frac {y_{max} - y_{min}}{x_{max} - x_{min}} + y_{min}$
 
-$\Large b =  b_{reg} \cdot \frac {y_{max} - y_{min}} {x_{max} - x_{min}}$ 
+$\qquad\qquad\qquad \Large b =  b_{reg} \cdot \frac {y_{max} - y_{min}} {x_{max} - x_{min}}$ 
+ <br>  <br>
+
+Регуляризованные коэффициенты $\Large a_{reg}, b_{reg}$ выражаются через первоначальных значения $\Large a; b$   так:
  
- Регуляризованные коэффициенты $\Large a_{reg}, b_{reg}$ выражаются через первоначальных значения $\Large a,\; b$   так:
+ $\qquad\qquad\qquad \Large b_{reg} =  b \cdot \frac {\Delta_x}{\Delta_y} =  b \cdot \frac {x_{max} - x_{min}} {y_{max} - y_{min}}$
  
- $\Large b_{reg} =  b \cdot \frac {\Delta_x}{\Delta_y} =  b \cdot \frac {x_{max} - x_{min}} {y_{max} - y_{min}}$
- 
- $$\Large a_{reg} = \frac {a} {{y_{max} - y_{min}}} + \frac {b_{reg} \cdot x_{min}}{x_{max} - x_{min}} - \frac {y_{min}}{{{y_{max} - y_{min}}}} = \frac {a - y_{min}} {{y_{max} - y_{min}}} + \frac {b \cdot x_{min}}{y_{max} - y_{min}} = \frac {a + {b \cdot x_{min}} - y_{min}} {y_{max} - y_{min}}$$
- 
- Т.е. при начальных  $$\Large a = b = 0:$$    $$\Large b_{reg} = 0, \; a_{reg} = - \frac {y_{min}} {y_{max} - y_{min}}$$
- 
+ $\qquad\qquad\qquad \Large a_{reg} = \frac {a} {{y_{max} - y_{min}}} + \frac {b_{reg} \cdot x_{min}}{x_{max} - x_{min}} - \frac {y_{min}}{{{y_{max} - y_{min}}}} = \frac {a - y_{min}} {{y_{max} - y_{min}}} + \frac {b \cdot x_{min}}{y_{max} - y_{min}} = \frac {a + {b \cdot x_{min}} - y_{min}} {y_{max} - y_{min}}$
+ <br> <br>
+
+Т.е. при начальных  $\Large a = b = 0$: 
+<br>    
+$\qquad\qquad\qquad \Large b_{reg} = 0$ 
+<br> 
+$\qquad\qquad\qquad \Large a_{reg} = - \frac {y_{min}} {y_{max} - y_{min}}$
+<br><br>
  Выражение для линейной регрессии через регуляризованные коэффициенты $$\Large a_{reg}, b_{reg}$$ также можно представить в виде:
  $\Large y = {\Delta_y} \cdot {a_{reg}} - {x_{min}} \cdot \frac {\Delta_y} {\Delta_x} \cdot b_{reg} + y_{min} + (b_{reg} \cdot \frac {\Delta_y}{\Delta_x}) \cdot x = {\Delta_y} \cdot {a_{reg}} + b_{reg} \cdot \frac {\Delta_y}{\Delta_x} \cdot(x - x_{min}) + y_{min}$
  
