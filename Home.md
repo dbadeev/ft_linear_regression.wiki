@@ -195,16 +195,15 @@ $\Large R^2 = 0.7329659255274605, \quad MSE = 445645.24511545297$
 ## Примеры
 Несколько примеров запуска обучающей и предсказывающей программ с разными параметрами.
 
-1. **Запуск обучающей программы _train.py_ с параметрами:** <br>
-$\qquad\qquad\qquad \Large g$ - вывод графика функции потерь в зависимости от эпохи;<br>
-$\qquad\qquad\qquad \Large t$ - вывод графика с исходными данными и предсказанной зависимостью между пробегом и ценой автомобиля;<br>
-$\qquad\qquad\qquad \Large c$ - анимация изменения по эпохам предсказания зависимости  между пробегом и ценой автомобиля;<br>
-$\qquad\qquad\qquad \Large q$ - качество модели (R-square, MSE)<br><br>
+1. **Запуск обучающей программы _train.py_ с параметрами** <br><br>
+$\qquad$ Параметр $\Large -g \ :$  вывод графика функции потерь в зависимости от эпохи <br>
+<img width="568" alt="Training diagram loss-epochs" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/c72e0921-2bad-44a9-9b52-214f1b7d5532"> <br> <br>
 
-![Training diagram loss-epochs](https://github.com/dbadeev/ft_linear_regression/assets/50623941/c72e0921-2bad-44a9-9b52-214f1b7d5532) <br>
-![Training diagram data-line_prediction](https://github.com/dbadeev/ft_linear_regression/assets/50623941/ebca3ac6-f43b-412c-9451-294ad8deea6f) <br>
-![Training animation line_prediction-epochs](https://github.com/dbadeev/ft_linear_regression/assets/50623941/c8dc9be4-d9b3-49a9-aea1-b6bf501f8421) <br>
+$\qquad$ Параметр $\Large -t \ :$  вывод графика с исходными данными и предсказанной зависимостью между пробегом и ценой автомобиля
+<img width="568" alt="Training diagram data-line_prediction" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/ebca3ac6-f43b-412c-9451-294ad8deea6f"> <br> <br>
 
-<br>
-
+$\qquad$ Параметр $\Large -c \ :$  анимация изменения по эпохам предсказания зависимости  между пробегом и ценой автомобиля
+![Training animation line_prediction-epochs](https://github.com/dbadeev/ft_linear_regression/assets/50623941/c8dc9be4-d9b3-49a9-aea1-b6bf501f8421) <br> <br>
+ 
+$\qquad$ Параметр $\Large -q \ :$  качество модели (R-square, MSE)<br><br>
 <img width="568" alt="image" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/0de10e89-9ff9-4cf4-94e5-e2afb94fc42b"> <br>
