@@ -166,4 +166,27 @@ $\Large \overline y = \dfrac{\sum \limits_{i=1}^{n}y_i}{n}$, среднее на
 $\Large n$ - количество экспериментов. <br>
 ![Digrammatic representation for understanding R-Squared](https://github.com/dbadeev/ft_linear_regression/assets/50623941/d9f39b58-2f8e-44ce-9920-385e48612a14) <br>
 $\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad$ _Digrammatic representation for understanding R-Squared_
-<br> <br> <br>
+<br> <br> 
+
+
+Выразим  $SST (Sum \ of \ Squares \ Total)$ через $SSR (Sum \ of \ Squares \ Regression)$ и $SSE (Sum \ of \ Square \ residual \ Error)$ (см. рис.):
+            
+$\qquad\qquad\qquad \Large SST = SSR + SSE \Rightarrow SSR = SST - SSE$
+<br> <br> 
+
+Тогда, $\Large R^2 = \dfrac{SSR}{SST} = \dfrac{SST - SSE}{SST} = 1 - \dfrac{SSE}{SST} = 1 - \dfrac{\sum \limits_{i=1}^{n}(y_i - \hat y_i)^2}{\sum \limits_{i=1}^{n}(y_i - \overline{y})^2}$ <br> 
+Умножая числитель и знаменатель дроби на $\Large \frac{1}{n}$ , получим: <br> <br>
+$\qquad\qquad\qquad \Large R^2 = 1 - \dfrac{SSE}{SST} = 1 - \dfrac{MSE}{\frac{1}{n} \cdot \sum \limits_{i=1}^{n}(y_i - \overline{y})^2}$ <b>
+            
+По определению _дисперсии_: <br>
+            
+$\qquad\qquad\qquad \Large D[y] = \frac{1}{n} \cdot \sum \limits_{i=1}^{n}(y_i - \overline{y})^2$ 
+ <br>           
+Окончательно:
+<br>
+$\qquad\qquad\qquad \Large R^2 = \frac{MSE}{D[y]}$
+
+<br><br>
+Результат оценки качества описанной выше модели:
+
+$\Large R^2 = 0.7329659255274605, \quad MSE = 445645.24511545297$
