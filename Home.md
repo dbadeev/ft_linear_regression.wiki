@@ -205,4 +205,4 @@ $\qquad\qquad\qquad \Large q$ - качество модели (R-square, MSE)<br
 ![Training diagram data-line_prediction](https://github.com/dbadeev/ft_linear_regression/assets/50623941/ebca3ac6-f43b-412c-9451-294ad8deea6f) <br>
 ![Training animation line_prediction-epochs](https://github.com/dbadeev/ft_linear_regression/assets/50623941/0645e736-defe-4c8f-8bb5-779d3425d8e4) <br>
 
-![Training quality](https://github.com/dbadeev/ft_linear_regression/assets/50623941/0de10e89-9ff9-4cf4-94e5-e2afb94fc42b) <br>
+<img width="568" alt="image" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/0de10e89-9ff9-4cf4-94e5-e2afb94fc42b"> <br>
