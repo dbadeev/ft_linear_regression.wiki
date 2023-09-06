@@ -1,7 +1,7 @@
 # Проект FT Linear Regression
 
 ---
-## Постановка задачи:
+## Постановка задачи
 
 Пусть $\Large y$ - цены на автомобили, $\Large x$ - их соответствующие пробеги. <br>
 Нужно построить регрессионную модель, предсказывающую стоимость автомобиля по его пробегу на основе данных из датасета.
@@ -149,7 +149,7 @@ $\qquad\qquad\qquad \Large MSE =\frac {1} {N}\sum\limits_{i=1}^{N}(y_i - \hat y_
 $\Large y_i$ - наблюдаемые значения <br>
 $\Large \hat y_i = a + bx_i$, где $\Large x_i$ - признак (регрессор) $\Large i$-го эксперимента <br>
 $\Large N$ - количество экспериментов 
-![Mean Squared Error Representation](https://vitalflux.com/wp-content/uploads/2020/09/Regression-terminologies-Page-2-1024x619.png)
+![Mean Squared Error Representation](https://github.com/dbadeev/ft_linear_regression/assets/50623941/9de10f65-b884-4c0d-809c-8ef2e0c652ca)
 
             
 **Коэффициент детерминации $\Large (R-squared \  statistic)&**
