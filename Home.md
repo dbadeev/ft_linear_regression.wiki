@@ -148,11 +148,11 @@ $\Large [a, b] = [8499.586138425148, -0.021448835093484494]$
 $\qquad\qquad\qquad \Large MSE =\frac {1} {N}\sum\limits_{i=1}^{N}(y_i - \hat y_i)^2$, где <br>
 $\Large y_i$ - наблюдаемые значения <br>
 $\Large \hat y_i = a + bx_i$, где $\Large x_i$ - признак (регрессор) $\Large i$-го эксперимента <br>
-$\Large N$ - количество экспериментов 
-![Mean Squared Error Representation](https://github.com/dbadeev/ft_linear_regression/assets/50623941/9de10f65-b884-4c0d-809c-8ef2e0c652ca)
-<br>
+$\Large N$ - количество экспериментов <br>
+
+![Mean Squared Error Representation](https://github.com/dbadeev/ft_linear_regression/assets/50623941/9de10f65-b884-4c0d-809c-8ef2e0c652ca) <br>
 $\qquad\qquad\qquad\qquad\qquad\qquad$ _Mean Squared Error Representation_
-<br>
+<br> <br> <br>
             
 **Коэффициент детерминации $\Large (R-squared \  statistic)$** <br>
 Нормированная среднеквадратичная ошибка <br>
@@ -164,7 +164,6 @@ $\Large y_i$ - наблюдаемые значения, <br>
 $\Large \hat y_i = a + bx_i$, где $\Large x_i$ - признак (регрессор) $\Large i$-го эксперимента, <br>
 $\Large \overline y = \dfrac{\sum \limits_{i=1}^{n}y_i}{n}$, среднее наблюдаемых значений,<br>
 $\Large n$ - количество экспериментов. <br>
-![Digrammatic representation for understanding R-Squared](https://github.com/dbadeev/ft_linear_regression/assets/50623941/d9f39b58-2f8e-44ce-9920-385e48612a14)
-<br>
-$\qquad\qquad\qquad\qquad\qquad\qquad$ _Digrammatic representation for understanding R-Squared_
-<br><br>
+![Digrammatic representation for understanding R-Squared](https://github.com/dbadeev/ft_linear_regression/assets/50623941/d9f39b58-2f8e-44ce-9920-385e48612a14) <br>
+$\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad$ _Digrammatic representation for understanding R-Squared_
+<br> <br> <br>
