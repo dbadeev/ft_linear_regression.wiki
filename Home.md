@@ -152,13 +152,13 @@ $\Large N$ - количество экспериментов
 ![Mean Squared Error Representation](https://github.com/dbadeev/ft_linear_regression/assets/50623941/9de10f65-b884-4c0d-809c-8ef2e0c652ca)
 
             
-**Коэффициент детерминации $\Large (R-squared \  statistic)&**
-Нормированная среднеквадратичная ошибка. Выражается через $\Large SSR  (Sum \ of \ Squares \ Regression)$ и $\Large SST (Sum \ of \ Squares \ Total)$. <br>
-* Если значение близко к единице, то модель хорошо объясняет данные. 
+**Коэффициент детерминации $\Large (R-squared \  statistic)$** <br>
+Нормированная среднеквадратичная ошибка <br>
+* Выражается через $SSR  (Sum \ of \ Squares \ Regression)$ и $SST (Sum \ of \ Squares \ Total)$ <br>
+* Если значение близко к единице, то модель хорошо объясняет данные <br>
     
-            $\Large R^2 = \dfrac{SSR}{SST} = \dfrac{\sum \limits_{i=1}^{n}(\hat y_i - \overline y)^2}{\sum \limits_{i=1}^{n}(y_i - \overline{y})^2}$, где
-            $\Large y_i$ - наблюдаемые значения, 
-            $\Large \hat y_i = a + bx_i$, где 
-                    $\Large x_i$ - признак (регрессор) $$\Large i$$-го эксперимента, 
-            $\Large \overline y = \dfrac{\sum \limits_{i=1}^{n}y_i}{n}$, среднее наблюдаемых значений,
-            $$\Large n$ - количество экспериментов. 
+$\qquad\qquad\qquad \Large R^2 = \dfrac{SSR}{SST} = \dfrac{\sum \limits_{i=1}^{n}(\hat y_i - \overline y)^2}{\sum \limits_{i=1}^{n}(y_i - \overline{y})^2}$, где <br>
+$\Large y_i$ - наблюдаемые значения, <br>
+$\Large \hat y_i = a + bx_i$, где $\Large x_i$ - признак (регрессор) $\Large i$-го эксперимента, <br>
+$\Large \overline y = \dfrac{\sum \limits_{i=1}^{n}y_i}{n}$, среднее наблюдаемых значений,<br>
+$\Large n$ - количество экспериментов. 
