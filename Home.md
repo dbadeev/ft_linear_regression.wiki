@@ -162,3 +162,4 @@ $\Large y_i$ - наблюдаемые значения, <br>
 $\Large \hat y_i = a + bx_i$, где $\Large x_i$ - признак (регрессор) $\Large i$-го эксперимента, <br>
 $\Large \overline y = \dfrac{\sum \limits_{i=1}^{n}y_i}{n}$, среднее наблюдаемых значений,<br>
 $\Large n$ - количество экспериментов. 
+![Digrammatic representation for understanding R-Squared](https://github.com/dbadeev/ft_linear_regression/assets/50623941/d9f39b58-2f8e-44ce-9920-385e48612a14)
