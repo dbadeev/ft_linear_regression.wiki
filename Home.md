@@ -156,7 +156,7 @@ $\qquad\qquad\qquad\qquad\qquad\qquad$ _Mean Squared Error Representation_
             
 **Коэффициент детерминации $\Large (R-squared \  statistic)$** <br>
 Нормированная среднеквадратичная ошибка <br>
-* Выражается через $SSR  (Sum \ of \ Squares \ Regression)$ и $SST (Sum \ of \ Squares \ Total)$ <br>
+* Выражается через $\Large SSR  (Sum \ of \ Squares \ Regression)$ и $\Large SST (Sum \ of \ Squares \ Total)$ <br>
 * Если значение близко к единице, то модель хорошо объясняет данные <br>
     
 $\qquad\qquad\qquad \Large R^2 = \dfrac{SSR}{SST} = \dfrac{\sum \limits_{i=1}^{n}(\hat y_i - \overline y)^2}{\sum \limits_{i=1}^{n}(y_i - \overline{y})^2}$, где <br>
@@ -169,7 +169,7 @@ $\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad$ _Digrammatic repr
 <br> <br> 
 
 
-Выразим  $SST (Sum \ of \ Squares \ Total)$ через $SSR (Sum \ of \ Squares \ Regression)$ и $SSE (Sum \ of \ Square \ residual \ Error)$ (см. рис.):
+Выразим  $\Large SST (Sum \ of \ Squares \ Total)$ через $\Large SSR (Sum \ of \ Squares \ Regression)$ и $\Large SSE (Sum \ of \ Square \ residual \ Error)$ (см. рис.):
             
 $\qquad\qquad\qquad \Large SST = SSR + SSE \Rightarrow SSR = SST - SSE$
 <br> <br> 
@@ -195,7 +195,7 @@ $\Large R^2 = 0.7329659255274605, \quad MSE = 445645.24511545297$
 ## Примеры
 Несколько примеров запуска обучающей и предсказывающей программ с разными параметрами.
 
-1. **Запуск обучающей программы _train.py_ с параметрами** <br><br>
+**Запуск обучающей программы _train.py_ с параметрами** <br><br>
 $\qquad$ Параметр $\Large -g \ :$  вывод графика функции потерь в зависимости от эпохи <br>
 <img width="568" alt="Training diagram loss-epochs" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/c72e0921-2bad-44a9-9b52-214f1b7d5532"> <br> <br>
 
@@ -206,4 +206,9 @@ $\qquad$ Параметр $\Large -c \ :$  анимация изменения �
 ![Training animation line_prediction-epochs](https://github.com/dbadeev/ft_linear_regression/assets/50623941/c8dc9be4-d9b3-49a9-aea1-b6bf501f8421) <br> <br>
  
 $\qquad$ Параметр $\Large -q \ :$  качество модели (R-square, MSE)<br><br>
-<img width="568" alt="image" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/0de10e89-9ff9-4cf4-94e5-e2afb94fc42b"> <br>
+<img width="568" alt="image" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/0de10e89-9ff9-4cf4-94e5-e2afb94fc42b"> <br><br><br>
+
+**Запуск программы предсказания цены автомобиля по пробегу _predict.py_ с параметрами** <br><br>
+$\qquad$ Параметр $\Large -d \ :$  вывод информации о параметрах модели <br>
+$\qquad$ Параметр $\Large -m \ :$  пробег автомобиля в милях <br><br>
+<img width="568" alt="image" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/e5bc1b71-e00d-4f13-9d58-8b021f1d90e5"> 
