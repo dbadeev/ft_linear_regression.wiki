@@ -199,10 +199,10 @@ $\Large R^2 = 0.7329659255274605, \quad MSE = 445645.24511545297$
 $\qquad$ Параметр $\Large -g \ :$  вывод графика функции потерь в зависимости от эпохи <br>
 <img width="568" alt="Training diagram loss-epochs" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/c72e0921-2bad-44a9-9b52-214f1b7d5532"> <br> <br>
 
-$\qquad$ Параметр $\Large -t \ :$  вывод графика с исходными данными и предсказанной зависимостью между пробегом и ценой автомобиля
+$\qquad$ Параметр $\Large -t \ :$  вывод графика с исходными данными и предсказанной зависимостью между пробегом и ценой автомобиля <br>
 <img width="568" alt="Training diagram data-line_prediction" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/ebca3ac6-f43b-412c-9451-294ad8deea6f"> <br> <br>
 
-$\qquad$ Параметр $\Large -c \ :$  анимация изменения по эпохам предсказания зависимости  между пробегом и ценой автомобиля
+$\qquad$ Параметр $\Large -c \ :$  анимация изменения по эпохам предсказания зависимости  между пробегом и ценой автомобиля <br>
 ![Training animation line_prediction-epochs](https://github.com/dbadeev/ft_linear_regression/assets/50623941/c8dc9be4-d9b3-49a9-aea1-b6bf501f8421) <br> <br>
  
 $\qquad$ Параметр $\Large -q \ :$  качество модели (R-square, MSE)<br><br>
