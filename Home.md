@@ -149,8 +149,8 @@ $\qquad\qquad\qquad \Large MSE =\frac {1} {N}\sum\limits_{i=1}^{N}(y_i - \hat y_
 $\Large y_i$ - наблюдаемые значения <br>
 $\Large \hat y_i = a + bx_i$, где $\Large x_i$ - признак (регрессор) $\Large i$-го эксперимента <br>
 $\Large N$ - количество экспериментов <br>
-
-![Mean Squared Error Representation](https://github.com/dbadeev/ft_linear_regression/assets/50623941/9de10f65-b884-4c0d-809c-8ef2e0c652ca) <br>
+<img width="574" alt="image" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/40b7766f-1c7a-48e2-afb1-541401f95b47">
+ <br>
 $\qquad\qquad\qquad\qquad\qquad\qquad$ _Mean Squared Error Representation_
 <br> <br> <br>
             
@@ -164,7 +164,7 @@ $\Large y_i$ - наблюдаемые значения, <br>
 $\Large \hat y_i = a + bx_i$, где $\Large x_i$ - признак (регрессор) $\Large i$-го эксперимента, <br>
 $\Large \overline y = \dfrac{\sum \limits_{i=1}^{n}y_i}{n}$, среднее наблюдаемых значений,<br>
 $\Large n$ - количество экспериментов. <br>
-![Digrammatic representation for understanding R-Squared](https://github.com/dbadeev/ft_linear_regression/assets/50623941/d9f39b58-2f8e-44ce-9920-385e48612a14) <br>
+<img width="574" alt="image" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/1279c482-41e7-41bf-a686-701c616f49f7"> <br>
 $\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad$ _Digrammatic representation for understanding R-Squared_
 <br> <br> 
 
@@ -197,18 +197,18 @@ $\Large R^2 = 0.7329659255274605, \quad MSE = 445645.24511545297$
 
 **Запуск обучающей программы _train.py_ с параметрами** <br><br>
 $\qquad$ Параметр $\Large -g \ :$  вывод графика функции потерь в зависимости от эпохи <br>
-<img width="568" alt="Training diagram loss-epochs" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/c72e0921-2bad-44a9-9b52-214f1b7d5532"> <br> <br>
+<img width="574" alt="image" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/f45bd866-b6c1-460e-8bcf-5abf57ce8ddf"> <br> <br>
 
 $\qquad$ Параметр $\Large -t \ :$  вывод графика с исходными данными и предсказанной зависимостью между пробегом и ценой автомобиля <br>
-<img width="568" alt="Training diagram data-line_prediction" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/ebca3ac6-f43b-412c-9451-294ad8deea6f"> <br> <br>
+<img width="574" alt="image" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/56df59d4-4792-461e-8b15-9abcf0c14ba7"> <br> <br>
 
 $\qquad$ Параметр $\Large -c \ :$  анимация изменения по эпохам предсказания зависимости  между пробегом и ценой автомобиля <br>
-![Training animation line_prediction-epochs](https://github.com/dbadeev/ft_linear_regression/assets/50623941/c8dc9be4-d9b3-49a9-aea1-b6bf501f8421) <br> <br>
+![ft_lin_reg_video](https://github.com/dbadeev/ft_linear_regression/assets/50623941/6fd44ff0-09e7-4a12-8a52-098192ce0317) <br> <br>
  
 $\qquad$ Параметр $\Large -q \ :$  качество модели (R-square, MSE)<br><br>
-<img width="568" alt="image" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/0de10e89-9ff9-4cf4-94e5-e2afb94fc42b"> <br><br><br>
+<img width="574" alt="image" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/c7e2ea7c-b7df-4551-b4a2-30dd863b8ddf"> <br><br><br>
 
 **Запуск программы предсказания цены автомобиля по пробегу _predict.py_ с параметрами** <br><br>
 $\qquad$ Параметр $\Large -d \ :$  вывод информации о параметрах модели <br>
 $\qquad$ Параметр $\Large -m \ :$  пробег автомобиля в милях <br><br>
-<img width="568" alt="image" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/e5bc1b71-e00d-4f13-9d58-8b021f1d90e5"> 
+<img width="574" alt="image" src="https://github.com/dbadeev/ft_linear_regression/assets/50623941/29976c95-176f-41f1-bb3d-e8db49ebfe84"> 
